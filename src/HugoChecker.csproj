@@ -23,7 +23,7 @@
     <PackageReference Include="OpenAI" Version="1.7.2" />
     <PackageReference Include="SpellCheck.Dictionaries" Version="1.2.0" />
     <PackageReference Include="SpellCheck.Simple" Version="1.2.0" />
-    <PackageReference Include="YamlDotNet" Version="13.7.1" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 
